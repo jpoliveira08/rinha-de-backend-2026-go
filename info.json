@@ -1,0 +1,7 @@
+{
+    "participants": ["YOUR FULL NAME"],
+    "social": ["https://github.com/GITHUB_USER"],
+    "source-code-repo": "https://github.com/GITHUB_USER/rinha-de-backend-2026",
+    "stack": ["go", "nginx", "fasthttp", "ivf-knn"],
+    "open_to_work": false
+}
